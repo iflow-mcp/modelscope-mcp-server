@@ -1,5 +1,6 @@
+## Here's my code: 
 [project]
-name = "modelscope-mcp-server"
+name = "iflow-mcp-modelscope-mcp-server"
 dynamic = ["version"]
 description = "A Model Context Protocol (MCP) server that integrates with ModelScope's ecosystem."
 readme = "README.md"
